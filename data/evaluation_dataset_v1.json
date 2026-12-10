@@ -1,0 +1,874 @@
+[
+  {
+    "question_id": "Q1",
+    "question": "What protocol proposed by Anthropic focuses on interactions between agents and non-agent resources to establish standardized interfaces for tool invocation?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 31,
+    "expected_page_index": 30,
+    "ground_truth_answer": "The Model Context Protocol (MCP) establishes standardized interfaces for tool invocation between agents and non-agent resources.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 31,
+        "page_index": 30,
+        "anchor": "standardized interfaces for tool invocation"
+      }
+    ]
+  },
+  {
+    "question_id": "Q2",
+    "question": "What are the three conceptual dimensions of the Agentic Web framework proposed in the paper?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 18,
+    "expected_page_index": 17,
+    "ground_truth_answer": "The Agentic Web framework is built on three dimensions: Intelligence, Interaction, and Economy.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 18,
+        "page_index": 17,
+        "anchor": "Intelligence, Interaction, and Economy"
+      }
+    ]
+  },
+  {
+    "question_id": "Q3",
+    "question": "How many AI agent tools were integrated across Microsoft platforms as announced at Build 2025?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 12,
+    "expected_page_index": 11,
+    "ground_truth_answer": "Over 50 AI agent tools were integrated across Microsoft platforms.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 12,
+        "page_index": 11,
+        "anchor": "Over 50 AI agent tools"
+      }
+    ]
+  },
+  {
+    "question_id": "Q4",
+    "question": "What is meant by the 'Agent Attention Economy' in the Agentic Web era?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 13,
+    "expected_page_index": 12,
+    "ground_truth_answer": "The Agent Attention Economy is a paradigm where tools and services compete for invocation by AI agents rather than human clicks.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 13,
+        "page_index": 12,
+        "anchor": "Agent Attention Economy"
+      }
+    ]
+  },
+  {
+    "question_id": "Q5",
+    "question": "What framework does the proposed recommending policy build upon to handle large action spaces and reduce redundant computation?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 2,
+    "expected_page_index": 1,
+    "ground_truth_answer": "The recommending policy is based on the Actor-Critic framework.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 2,
+        "page_index": 1,
+        "anchor": "builds upon the Actor-Critic framework"
+      }
+    ]
+  },
+  {
+    "question_id": "Q6",
+    "question": "How is the state space defined in the Markov Decision Process for the list-wise recommender system?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 3,
+    "expected_page_index": 2,
+    "ground_truth_answer": "The state space consists of the user's browsing history represented by the previous N items browsed before time t.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 3,
+        "page_index": 2,
+        "anchor": "previous N items"
+      }
+    ]
+  },
+  {
+    "question_id": "Q7",
+    "question": "What algorithm is used to train the parameters of the LIRD reinforcement learning framework?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 6,
+    "expected_page_index": 5,
+    "ground_truth_answer": "The Deep Deterministic Policy Gradient (DDPG) algorithm is used.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 6,
+        "page_index": 5,
+        "anchor": "DDPG algorithm"
+      }
+    ]
+  },
+  {
+    "question_id": "Q8",
+    "question": "What value is used for the soft target update parameter (tau) during training?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 6,
+    "expected_page_index": 5,
+    "ground_truth_answer": "The value used for tau is 0.001.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 6,
+        "page_index": 5,
+        "anchor": "0.001"
+      }
+    ]
+  },
+  {
+    "question_id": "Q9",
+    "question": "What reinforcement learning algorithm is used to manage user profiles in the ExTraS system?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 9,
+    "expected_page_index": 8,
+    "ground_truth_answer": "The system uses the Q-learning algorithm.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 9,
+        "page_index": 8,
+        "anchor": "Q-learning [29]"
+      }
+    ]
+  },
+  {
+    "question_id": "Q10",
+    "question": "How is the ExTraS prototype implemented to adapt HTML documents for users?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 11,
+    "expected_page_index": 10,
+    "ground_truth_answer": "It is implemented as a Firefox extension that modifies HTML and CSS on the client side.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 11,
+        "page_index": 10,
+        "anchor": "implemented as a Firefox extension"
+      }
+    ]
+  },
+  {
+    "question_id": "Q11",
+    "question": "What was the average age of the elderly users involved in the real-user evaluation of the ExTraS system?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 18,
+    "expected_page_index": 17,
+    "ground_truth_answer": "The average age of the elderly users was 67.1 years.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 18,
+        "page_index": 17,
+        "anchor": "average value of 67.1"
+      }
+    ]
+  },
+  {
+    "question_id": "Q12",
+    "question": "Both the list-wise recommendation system and the ExTraS system use reinforcement learning. Which paper specifically employs the Deep Deterministic Policy Gradient (DDPG) algorithm?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 6,
+    "expected_page_index": 5,
+    "ground_truth_answer": "The paper 'Deep Reinforcement Learning for List-wise Recommendations' employs the Deep Deterministic Policy Gradient (DDPG) algorithm.",
+    "answer_type": "cross-paper",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 6,
+        "page_index": 5,
+        "anchor": "DDPG algorithm"
+      },
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 9,
+        "page_index": 8,
+        "anchor": "Q-learning [29]"
+      }
+    ],
+    "source_pdf_names": [
+      "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+      "SI_COMPSAC_revised.pdf"
+    ]
+  },
+  {
+    "question_id": "Q13",
+    "question": "What are the four fundamental components of Google's A2A protocol as described in the Agentic Web paper?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 33,
+    "expected_page_index": 32,
+    "ground_truth_answer": "The four fundamental components of A2A are Agent Card, Task, Message, and Artifact.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 33,
+        "page_index": 32,
+        "anchor": "Agent Card, Task"
+      },
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 34,
+        "page_index": 33,
+        "anchor": "Message, Artifact"
+      }
+    ]
+  },
+  {
+    "question_id": "Q14",
+    "question": "Which four parties make up the working process of the Model Context Protocol (MCP)?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 32,
+    "expected_page_index": 31,
+    "ground_truth_answer": "MCP works through the collaboration of the Host, the MCP Clients, the MCP Servers, and the Resources.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 32,
+        "page_index": 31,
+        "anchor": "Host, MCP Client"
+      },
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 33,
+        "page_index": 32,
+        "anchor": "MCP Server, Resource"
+      }
+    ]
+  },
+  {
+    "question_id": "Q15",
+    "question": "Why does the Agentic Web paper argue that HTTP and RPC are not sufficient for agent communication?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 30,
+    "expected_page_index": 29,
+    "ground_truth_answer": "HTTP and RPC mainly transport data with a synchronous request-response model and lack semantic support, so they cannot handle task-specific context management, semantic accuracy between LLM-based agents, or the high interactivity (long-running, asynchronous, multi-phase tasks with user confirmation) that agents need.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 30,
+        "page_index": 29,
+        "anchor": "semantic accuracy in communication"
+      },
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 31,
+        "page_index": 30,
+        "anchor": "high interactivity"
+      }
+    ]
+  },
+  {
+    "question_id": "Q16",
+    "question": "What three foundational capabilities does MCP introduce according to the paper's discussion of the Interaction Dimension?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 19,
+    "expected_page_index": 18,
+    "ground_truth_answer": "MCP introduces dynamic capability discovery, semantic context preservation, and privacy-aware collaboration.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 19,
+        "page_index": 18,
+        "anchor": "dynamic capability discovery; semantic context preservation; privacy-aware collaboration"
+      }
+    ]
+  },
+  {
+    "question_id": "Q17",
+    "question": "How does the paper distinguish the Agent-as-User role from the Agent-as-Interface role?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 17,
+    "expected_page_index": 16,
+    "ground_truth_answer": "Agent-as-User (downward-facing) means agents act as autonomous web users that navigate and consume web resources in place of humans; Agent-as-Interface (upward-facing) means agents act as intermediaries that translate a human's high-level intentions into executable actions across web services.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 17,
+        "page_index": 16,
+        "anchor": "Agent-as-User (Downward-facing)"
+      },
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 17,
+        "page_index": 16,
+        "anchor": "Agent-as-Interface (Upward-facing)"
+      }
+    ]
+  },
+  {
+    "question_id": "Q18",
+    "question": "How many tasks, websites and domains does the Mind2Web benchmark cover according to the Agentic Web paper?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 39,
+    "expected_page_index": 38,
+    "ground_truth_answer": "Mind2Web includes over 2,000 open-ended tasks across 137 websites in 31 domains.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 39,
+        "page_index": 38,
+        "anchor": "137 websites in 31 domains"
+      }
+    ]
+  },
+  {
+    "question_id": "Q19",
+    "question": "What success rate did Google's Project Mariner achieve on the WebVoyager benchmark?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 40,
+    "expected_page_index": 39,
+    "ground_truth_answer": "Project Mariner achieved an 83.5% success rate on long-horizon web tasks on the WebVoyager benchmark.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 40,
+        "page_index": 39,
+        "anchor": "83.5% success rate"
+      }
+    ]
+  },
+  {
+    "question_id": "Q20",
+    "question": "According to the paper's cross-era comparison table, which key metrics characterize the Agentic Web era?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 14,
+    "expected_page_index": 13,
+    "ground_truth_answer": "In the Agentic Web era the key metrics are service invocation frequency, capability relevance, and agent response success rate.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 14,
+        "page_index": 13,
+        "anchor": "Service invocation frequency"
+      }
+    ]
+  },
+  {
+    "question_id": "Q21",
+    "question": "How does the FLARE method decide what to retrieve, according to the Agentic Web paper?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 22,
+    "expected_page_index": 21,
+    "ground_truth_answer": "FLARE uses iterative retrieval: the model forecasts the next sentence, uses low-confidence predictions to form pseudo-queries, and refines its output through successive retrieval rounds.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 22,
+        "page_index": 21,
+        "anchor": "FLARE adopts an iterative retrieval strategy"
+      }
+    ]
+  },
+  {
+    "question_id": "Q22",
+    "question": "How many recommendation sessions were used in the list-wise recommendation experiments, and how were they split into training and testing sets?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 7,
+    "expected_page_index": 6,
+    "ground_truth_answer": "100,000 recommendation sessions (1,156,675 items) were collected in temporal order; the first 70% of sessions form the training set and the later 30% the testing set.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "100,000 recommendation sessions"
+      }
+    ]
+  },
+  {
+    "question_id": "Q23",
+    "question": "Which recommendation list length K and which simulator parameter alpha gave the best performance in the LIRD experiments?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 7,
+    "expected_page_index": 6,
+    "ground_truth_answer": "LIRD performed best with a recommendation list length of K = 4, and the simulator performed best with alpha = 0.2.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "best performance when K = 4"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 8,
+        "page_index": 7,
+        "anchor": "α = 0.2"
+      }
+    ]
+  },
+  {
+    "question_id": "Q24",
+    "question": "What rewards are assigned to skipped, clicked and ordered items, and what discount factor gamma is used in the LIRD experiments?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 7,
+    "expected_page_index": 6,
+    "ground_truth_answer": "Skipped, clicked and ordered items receive rewards of 0, 1 and 5 respectively, and the discount factor gamma is 0.75.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "empirically set as 0, 1, and 5"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "0.75"
+      }
+    ]
+  },
+  {
+    "question_id": "Q25",
+    "question": "What is the purpose of the online environment simulator in the LIRD framework, and how does it produce a reward?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 2,
+    "expected_page_index": 1,
+    "ground_truth_answer": "Because online rewards are hard to obtain before deployment, the simulator lets the model be pre-trained and evaluated offline. Given a state-action pair it matches it to historical state-action-reward records in memory using a cosine similarity that mixes state and action similarity (weighted by alpha) and samples a reward.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 2,
+        "page_index": 1,
+        "anchor": "online environment simulator"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 4,
+        "page_index": 3,
+        "anchor": "cosine similarity"
+      }
+    ]
+  },
+  {
+    "question_id": "Q26",
+    "question": "Why does the list-wise recommendation paper prefer an Actor-Critic architecture over a standard DQN for large item spaces?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 2,
+    "expected_page_index": 1,
+    "ground_truth_answer": "Standard DQN architectures either cannot handle a large, dynamic action space or require separate Q-value calculations for many candidate actions. In LIRD, the Actor takes the current state and outputs the parameters of a state-specific scoring function; the recommender scores items and selects the highest-scoring item. The Critic evaluates the selected action. This avoids redundant computation, and the paper reports that LIRD performs similarly to DQN while training much faster.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 2,
+        "page_index": 1,
+        "anchor": "Actor inputs the current state and aims to output the parameters of a state-specific scoring function"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "LIRD performs similar to DQN, but the training speed of LIRD is much faster than DQN"
+      }
+    ]
+  },
+  {
+    "question_id": "Q27",
+    "question": "Which baseline methods and evaluation metrics are used to evaluate LIRD?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 7,
+    "expected_page_index": 6,
+    "ground_truth_answer": "LIRD is compared against CF, FM, DNN, RNN and DQN baselines, and evaluated with MAP and NDCG.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "we select MAP"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 7,
+        "page_index": 6,
+        "anchor": "Factorization Machines"
+      }
+    ]
+  },
+  {
+    "question_id": "Q28",
+    "question": "Why did the ExTraS authors choose Q-learning rather than other reinforcement learning algorithms such as SARSA?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 5,
+    "expected_page_index": 4,
+    "ground_truth_answer": "Q-learning converges slightly slower than temporal-difference methods like SARSA, but it can keep learning while policies change and reacts more efficiently to changes, which matters because user preferences change over time; it is also simple and widely understood.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 5,
+        "page_index": 4,
+        "anchor": "continue learning while changing policies"
+      }
+    ]
+  },
+  {
+    "question_id": "Q29",
+    "question": "What are the three modules of the ExTraS system architecture?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 6,
+    "expected_page_index": 5,
+    "ground_truth_answer": "ExTraS is structured in three modules: the Profiling Module, the Learning Module and the Adaptation Module.",
+    "answer_type": "factual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 6,
+        "page_index": 5,
+        "anchor": "Profiling Module, the Learning Module and the Adaptation Module"
+      }
+    ]
+  },
+  {
+    "question_id": "Q30",
+    "question": "How does ExTraS decide whether to propose an adaptation to the user or apply it automatically?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 9,
+    "expected_page_index": 8,
+    "ground_truth_answer": "It uses the reward value r of a discarded characteristic and a negative threshold t: if t < r < 0 the system only proposes the adaptation, rewarding or punishing it depending on acceptance; if r < t it adapts automatically, and a rejection earns a punishment.",
+    "answer_type": "conceptual",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 9,
+        "page_index": 8,
+        "anchor": "the system proposes such an adaptation"
+      },
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 10,
+        "page_index": 9,
+        "anchor": "automatically adapts such characteristics"
+      }
+    ]
+  },
+  {
+    "question_id": "Q31",
+    "question": "How many elderly users took part in the ExTraS user evaluation, how were they grouped, and how long was the second phase of the trial?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 18,
+    "expected_page_index": 17,
+    "ground_truth_answer": "Ten elderly users took part, split into an expert group and a non-expert group of five users each; in the second phase they used ExTraS for 8 weeks.",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 18,
+        "page_index": 17,
+        "anchor": "composed by 5 users"
+      },
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 19,
+        "page_index": 18,
+        "anchor": "8 weeks period"
+      }
+    ]
+  },
+  {
+    "question_id": "Q32",
+    "question": "Which ExTraS task took the longest to complete on average and received the lowest average score in the first questionnaire phase?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 20,
+    "expected_page_index": 19,
+    "ground_truth_answer": "Task 4, changing ExTraS options on the Firefox add-ons page, took the longest (average 3:18) and had the lowest average score (6.8).",
+    "answer_type": "numerical",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 20,
+        "page_index": 19,
+        "anchor": "3:18"
+      }
+    ]
+  },
+  {
+    "question_id": "Q33",
+    "question": "Which MDP-based recommender system work by Shani et al. is cited by both the Agentic Web survey and the list-wise recommendation paper?",
+    "paper_title": "Multiple papers",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": 23,
+    "expected_page_index": 22,
+    "ground_truth_answer": "Both cite Shani, Heckerman and Brafman's 2005 work 'An MDP-based recommender system', which formulates recommendation as a sequential decision (MDP) problem.",
+    "answer_type": "cross-paper",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 23,
+        "page_index": 22,
+        "anchor": "Shani et al."
+      },
+      {
+        "source_pdf_name": "2507.21206v1.pdf",
+        "page_number": 71,
+        "page_index": 70,
+        "anchor": "Guy Shani, David Heckerman, and Ronen I Brafman. An mdp-based recommender system"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 8,
+        "page_index": 7,
+        "anchor": "Shani et al.[23]"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 9,
+        "page_index": 8,
+        "anchor": "Shani, Heckerman, and Brafman. An MDP-based recommender system"
+      }
+    ],
+    "source_pdf_names": [
+      "2507.21206v1.pdf",
+      "Deep Reinforcement Learning for List-wise Recommendations.pdf"
+    ]
+  },
+  {
+    "question_id": "Q34",
+    "question": "How does the reinforcement learning approach in ExTraS differ from the one in the list-wise recommendation paper (LIRD)?",
+    "paper_title": "Multiple papers",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": 9,
+    "expected_page_index": 8,
+    "ground_truth_answer": "ExTraS uses Q-learning to update user profiles containing typographic preferences based on adaptation feedback, while LIRD uses deep reinforcement learning with an Actor-Critic framework trained using DDPG to recommend lists of items in a large action space.",
+    "answer_type": "cross-paper",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 9,
+        "page_index": 8,
+        "anchor": "Q-learning [29]"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 6,
+        "page_index": 5,
+        "anchor": "DDPG algorithm"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 2,
+        "page_index": 1,
+        "anchor": "builds upon the Actor-Critic framework"
+      }
+    ],
+    "source_pdf_names": [
+      "SI_COMPSAC_revised.pdf",
+      "Deep Reinforcement Learning for List-wise Recommendations.pdf"
+    ]
+  },
+  {
+    "question_id": "Q35",
+    "question": "Both the list-wise recommendation paper and the ExTraS paper rely on simulation. What does each of them simulate?",
+    "paper_title": "Multiple papers",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": 2,
+    "expected_page_index": 1,
+    "ground_truth_answer": "LIRD builds an online environment simulator from historical user records that returns a simulated reward for a state-action pair, enabling offline training and evaluation. ExTraS simulates users with dyslexia, low vision, and elderly users as agents with distinct preference profiles; their profile-based feedback on text adaptations drives the reward/punishment mechanism.",
+    "answer_type": "cross-paper",
+    "answerable": true,
+    "evidence": [
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 2,
+        "page_index": 1,
+        "anchor": "online environment simulator"
+      },
+      {
+        "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+        "page_number": 4,
+        "page_index": 3,
+        "anchor": "match the current state and action to existing historical state-action pairs, and stochastically generate a simulated reward"
+      },
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 14,
+        "page_index": 13,
+        "anchor": "Users were simulated as agents having different needs, based on their profiles"
+      },
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 15,
+        "page_index": 14,
+        "anchor": "Three different user models, one for each type"
+      },
+      {
+        "source_pdf_name": "SI_COMPSAC_revised.pdf",
+        "page_number": 15,
+        "page_index": 14,
+        "anchor": "feedback was generated on the basis of the user model"
+      }
+    ],
+    "source_pdf_names": [
+      "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+      "SI_COMPSAC_revised.pdf"
+    ]
+  },
+  {
+    "question_id": "Q36",
+    "question": "How many training epochs and which GPU hardware were used to train the LIRD framework?",
+    "paper_title": "Deep Reinforcement Learning for List-wise Recommendations",
+    "source_pdf_name": "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+    "expected_page_number": null,
+    "expected_page_index": null,
+    "ground_truth_answer": "Not answerable: the paper does not report training epochs or GPU hardware.",
+    "answer_type": "unanswerable",
+    "answerable": false,
+    "evidence": []
+  },
+  {
+    "question_id": "Q37",
+    "question": "Was the improvement reported in the ExTraS elderly-user study statistically significant, and what was the p-value?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": null,
+    "expected_page_index": null,
+    "ground_truth_answer": "Not answerable: the paper reports questionnaire scores and times but no significance test or p-value.",
+    "answer_type": "unanswerable",
+    "answerable": false,
+    "evidence": []
+  },
+  {
+    "question_id": "Q38",
+    "question": "What numeric values were used for the learning step rate alpha and the discount factor gamma in the ExTraS Q-learning updates?",
+    "paper_title": "Automatic web content personalization through reinforcement learning",
+    "source_pdf_name": "SI_COMPSAC_revised.pdf",
+    "expected_page_number": null,
+    "expected_page_index": null,
+    "ground_truth_answer": "Not answerable: the paper defines alpha as a step rate and says gamma is below 1, but gives no specific values.",
+    "answer_type": "unanswerable",
+    "answerable": false,
+    "evidence": []
+  },
+  {
+    "question_id": "Q39",
+    "question": "What per-invocation price does the Agentic Web paper recommend charging for MCP tool calls?",
+    "paper_title": "Agentic Web: Weaving the Next Web with AI Agents",
+    "source_pdf_name": "2507.21206v1.pdf",
+    "expected_page_number": null,
+    "expected_page_index": null,
+    "ground_truth_answer": "Not answerable: the paper discusses billing challenges and pricing models in general but recommends no per-invocation price.",
+    "answer_type": "unanswerable",
+    "answerable": false,
+    "evidence": []
+  },
+  {
+    "question_id": "Q40",
+    "question": "Which of the uploaded papers evaluates its method on the MovieLens dataset?",
+    "paper_title": "Multiple papers",
+    "source_pdf_name": "Multiple papers",
+    "expected_page_number": null,
+    "expected_page_index": null,
+    "ground_truth_answer": "Not answerable: none of the uploaded papers evaluates on MovieLens.",
+    "answer_type": "unanswerable",
+    "answerable": false,
+    "evidence": [],
+    "source_pdf_names": [
+      "2507.21206v1.pdf",
+      "Deep Reinforcement Learning for List-wise Recommendations.pdf",
+      "SI_COMPSAC_revised.pdf"
+    ]
+  }
+]

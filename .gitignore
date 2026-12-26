@@ -31,6 +31,9 @@ notebook/
 # Vector database (local data)
 # ============================
 data/vector_store/
+data/eval_index/
+**/.cache/
+*.tmp
 
 # ============================
 # Editor / IDE files

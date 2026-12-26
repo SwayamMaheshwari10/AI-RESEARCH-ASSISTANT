@@ -1,0 +1,177 @@
+[
+    {
+        "question_id":  "Q1",
+        "question":  "What protocol proposed by Anthropic focuses on interactions between agents and non-agent resources to establish standardized interfaces for tool invocation?",
+        "ground_truth_answer":  "The Model Context Protocol (MCP) establishes standardized interfaces for tool invocation between agents and non-agent resources."
+    },
+    {
+        "question_id":  "Q2",
+        "question":  "What are the three conceptual dimensions of the Agentic Web framework proposed in the paper?",
+        "ground_truth_answer":  "The Agentic Web framework is built on three dimensions: Intelligence, Interaction, and Economy."
+    },
+    {
+        "question_id":  "Q3",
+        "question":  "How many AI agent tools were integrated across Microsoft platforms as announced at Build 2025?",
+        "ground_truth_answer":  "Over 50 AI agent tools were integrated across Microsoft platforms."
+    },
+    {
+        "question_id":  "Q4",
+        "question":  "What is meant by the \u0027Agent Attention Economy\u0027 in the Agentic Web era?",
+        "ground_truth_answer":  "The Agent Attention Economy is a paradigm where tools and services compete for invocation by AI agents rather than human clicks."
+    },
+    {
+        "question_id":  "Q5",
+        "question":  "What framework does the proposed recommending policy build upon to handle large action spaces and reduce redundant computation?",
+        "ground_truth_answer":  "The recommending policy is based on the Actor-Critic framework."
+    },
+    {
+        "question_id":  "Q6",
+        "question":  "How is the state space defined in the Markov Decision Process for the list-wise recommender system?",
+        "ground_truth_answer":  "The state space consists of the user\u0027s browsing history represented by the previous N items browsed before time t."
+    },
+    {
+        "question_id":  "Q7",
+        "question":  "What algorithm is used to train the parameters of the LIRD reinforcement learning framework?",
+        "ground_truth_answer":  "The Deep Deterministic Policy Gradient (DDPG) algorithm is used."
+    },
+    {
+        "question_id":  "Q8",
+        "question":  "What value is used for the soft target update parameter (tau) during training?",
+        "ground_truth_answer":  "The value used for tau is 0.001."
+    },
+    {
+        "question_id":  "Q9",
+        "question":  "What reinforcement learning algorithm is used to manage user profiles in the ExTraS system?",
+        "ground_truth_answer":  "The system uses the Q-learning algorithm."
+    },
+    {
+        "question_id":  "Q10",
+        "question":  "How is the ExTraS prototype implemented to adapt HTML documents for users?",
+        "ground_truth_answer":  "It is implemented as a Firefox extension that modifies HTML and CSS on the client side."
+    },
+    {
+        "question_id":  "Q11",
+        "question":  "What was the average age of the elderly users involved in the real-user evaluation of the ExTraS system?",
+        "ground_truth_answer":  "The average age of the elderly users was 67.1 years."
+    },
+    {
+        "question_id":  "Q12",
+        "question":  "Both the list-wise recommendation system and the ExTraS system use reinforcement learning. Which paper specifically employs the Deep Deterministic Policy Gradient (DDPG) algorithm?",
+        "ground_truth_answer":  "The paper \u0027Deep Reinforcement Learning for List-wise Recommendations\u0027 employs the Deep Deterministic Policy Gradient (DDPG) algorithm."
+    },
+    {
+        "question_id":  "Q13",
+        "question":  "What are the four fundamental components of Google\u0027s A2A protocol as described in the Agentic Web paper?",
+        "ground_truth_answer":  "The four fundamental components of A2A are Agent Card, Task, Message, and Artifact."
+    },
+    {
+        "question_id":  "Q14",
+        "question":  "Which four parties make up the working process of the Model Context Protocol (MCP)?",
+        "ground_truth_answer":  "MCP works through the collaboration of the Host, the MCP Clients, the MCP Servers, and the Resources."
+    },
+    {
+        "question_id":  "Q15",
+        "question":  "Why does the Agentic Web paper argue that HTTP and RPC are not sufficient for agent communication?",
+        "ground_truth_answer":  "HTTP and RPC mainly transport data with a synchronous request-response model and lack semantic support, so they cannot handle task-specific context management, semantic accuracy between LLM-based agents, or the high interactivity (long-running, asynchronous, multi-phase tasks with user confirmation) that agents need."
+    },
+    {
+        "question_id":  "Q16",
+        "question":  "What three foundational capabilities does MCP introduce according to the paper\u0027s discussion of the Interaction Dimension?",
+        "ground_truth_answer":  "MCP introduces dynamic capability discovery, semantic context preservation, and privacy-aware collaboration."
+    },
+    {
+        "question_id":  "Q17",
+        "question":  "How does the paper distinguish the Agent-as-User role from the Agent-as-Interface role?",
+        "ground_truth_answer":  "Agent-as-User (downward-facing) means agents act as autonomous web users that navigate and consume web resources in place of humans; Agent-as-Interface (upward-facing) means agents act as intermediaries that translate a human\u0027s high-level intentions into executable actions across web services."
+    },
+    {
+        "question_id":  "Q18",
+        "question":  "How many tasks, websites and domains does the Mind2Web benchmark cover according to the Agentic Web paper?",
+        "ground_truth_answer":  "Mind2Web includes over 2,000 open-ended tasks across 137 websites in 31 domains."
+    },
+    {
+        "question_id":  "Q19",
+        "question":  "What success rate did Google\u0027s Project Mariner achieve on the WebVoyager benchmark?",
+        "ground_truth_answer":  "Project Mariner achieved an 83.5% success rate on long-horizon web tasks on the WebVoyager benchmark."
+    },
+    {
+        "question_id":  "Q20",
+        "question":  "According to the paper\u0027s cross-era comparison table, which key metrics characterize the Agentic Web era?",
+        "ground_truth_answer":  "In the Agentic Web era the key metrics are service invocation frequency, capability relevance, and agent response success rate."
+    },
+    {
+        "question_id":  "Q21",
+        "question":  "How does the FLARE method decide what to retrieve, according to the Agentic Web paper?",
+        "ground_truth_answer":  "FLARE uses iterative retrieval: the model forecasts the next sentence, uses low-confidence predictions to form pseudo-queries, and refines its output through successive retrieval rounds."
+    },
+    {
+        "question_id":  "Q22",
+        "question":  "How many recommendation sessions were used in the list-wise recommendation experiments, and how were they split into training and testing sets?",
+        "ground_truth_answer":  "100,000 recommendation sessions (1,156,675 items) were collected in temporal order; the first 70% of sessions form the training set and the later 30% the testing set."
+    },
+    {
+        "question_id":  "Q23",
+        "question":  "Which recommendation list length K and which simulator parameter alpha gave the best performance in the LIRD experiments?",
+        "ground_truth_answer":  "LIRD performed best with a recommendation list length of K = 4, and the simulator performed best with alpha = 0.2."
+    },
+    {
+        "question_id":  "Q24",
+        "question":  "What rewards are assigned to skipped, clicked and ordered items, and what discount factor gamma is used in the LIRD experiments?",
+        "ground_truth_answer":  "Skipped, clicked and ordered items receive rewards of 0, 1 and 5 respectively, and the discount factor gamma is 0.75."
+    },
+    {
+        "question_id":  "Q25",
+        "question":  "What is the purpose of the online environment simulator in the LIRD framework, and how does it produce a reward?",
+        "ground_truth_answer":  "Because online rewards are hard to obtain before deployment, the simulator lets the model be pre-trained and evaluated offline. Given a state-action pair it matches it to historical state-action-reward records in memory using a cosine similarity that mixes state and action similarity (weighted by alpha) and samples a reward."
+    },
+    {
+        "question_id":  "Q26",
+        "question":  "Why does the list-wise recommendation paper prefer an Actor-Critic architecture over a standard DQN for large item spaces?",
+        "ground_truth_answer":  "Standard DQN architectures either cannot handle a large, dynamic action space or require separate Q-value calculations for many candidate actions. In LIRD, the Actor takes the current state and outputs the parameters of a state-specific scoring function; the recommender scores items and selects the highest-scoring item. The Critic evaluates the selected action. This avoids redundant computation, and the paper reports that LIRD performs similarly to DQN while training much faster."
+    },
+    {
+        "question_id":  "Q27",
+        "question":  "Which baseline methods and evaluation metrics are used to evaluate LIRD?",
+        "ground_truth_answer":  "LIRD is compared against CF, FM, DNN, RNN and DQN baselines, and evaluated with MAP and NDCG."
+    },
+    {
+        "question_id":  "Q28",
+        "question":  "Why did the ExTraS authors choose Q-learning rather than other reinforcement learning algorithms such as SARSA?",
+        "ground_truth_answer":  "Q-learning converges slightly slower than temporal-difference methods like SARSA, but it can keep learning while policies change and reacts more efficiently to changes, which matters because user preferences change over time; it is also simple and widely understood."
+    },
+    {
+        "question_id":  "Q29",
+        "question":  "What are the three modules of the ExTraS system architecture?",
+        "ground_truth_answer":  "ExTraS is structured in three modules: the Profiling Module, the Learning Module and the Adaptation Module."
+    },
+    {
+        "question_id":  "Q30",
+        "question":  "How does ExTraS decide whether to propose an adaptation to the user or apply it automatically?",
+        "ground_truth_answer":  "It uses the reward value r of a discarded characteristic and a negative threshold t: if t \u003c r \u003c 0 the system only proposes the adaptation, rewarding or punishing it depending on acceptance; if r \u003c t it adapts automatically, and a rejection earns a punishment."
+    },
+    {
+        "question_id":  "Q31",
+        "question":  "How many elderly users took part in the ExTraS user evaluation, how were they grouped, and how long was the second phase of the trial?",
+        "ground_truth_answer":  "Ten elderly users took part, split into an expert group and a non-expert group of five users each; in the second phase they used ExTraS for 8 weeks."
+    },
+    {
+        "question_id":  "Q32",
+        "question":  "Which ExTraS task took the longest to complete on average and received the lowest average score in the first questionnaire phase?",
+        "ground_truth_answer":  "Task 4, changing ExTraS options on the Firefox add-ons page, took the longest (average 3:18) and had the lowest average score (6.8)."
+    },
+    {
+        "question_id":  "Q33",
+        "question":  "Which MDP-based recommender system work by Shani et al. is cited by both the Agentic Web survey and the list-wise recommendation paper?",
+        "ground_truth_answer":  "Both cite Shani, Heckerman and Brafman\u0027s 2005 work \u0027An MDP-based recommender system\u0027, which formulates recommendation as a sequential decision (MDP) problem."
+    },
+    {
+        "question_id":  "Q34",
+        "question":  "How does the reinforcement learning approach in ExTraS differ from the one in the list-wise recommendation paper (LIRD)?",
+        "ground_truth_answer":  "ExTraS uses Q-learning to update user profiles containing typographic preferences based on adaptation feedback, while LIRD uses deep reinforcement learning with an Actor-Critic framework trained using DDPG to recommend lists of items in a large action space."
+    },
+    {
+        "question_id":  "Q35",
+        "question":  "Both the list-wise recommendation paper and the ExTraS paper rely on simulation. What does each of them simulate?",
+        "ground_truth_answer":  "LIRD builds an online environment simulator from historical user records that returns a simulated reward for a state-action pair, enabling offline training and evaluation. ExTraS simulates users with dyslexia, low vision, and elderly users as agents with distinct preference profiles; their profile-based feedback on text adaptations drives the reward/punishment mechanism."
+    }
+]

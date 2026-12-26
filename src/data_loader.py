@@ -1,24 +1,23 @@
 from pathlib import Path
-from typing import List, Any
+from typing import Any
+
 from langchain_community.document_loaders import PyPDFLoader
 
-def load_all_pdfs(data_dir: str)->List[Any]:
-    """Load all pdfs from data directory and convert to Langchain Document structure"""
-    data_path = Path(data_dir).resolve()
-    print(f"[DEBUG] Data Path: {data_path}")
-    documents = []
 
-    pdf_files = list(data_path.glob("**/*.pdf"))
-    print(f"[DEBUG] Found {len(pdf_files)} PDF files: {[str(f) for f in pdf_files]}")
+def load_all_pdfs(data_dir: str) -> list[Any]:
+    """Load PDFs as LangChain documents, retaining their source and page metadata."""
+    data_path = Path(data_dir).resolve()
+    documents = []
+    pdf_files = sorted(data_path.glob("**/*.pdf"))
+    if not pdf_files:
+        raise FileNotFoundError(f"No PDF files found under {data_path}.")
+
     for pdf_file in pdf_files:
-        print(f"[DEBUG] Loading PDF: {pdf_file}")
         try:
-            loader = PyPDFLoader(str(pdf_file))
-            loaded = loader.load()
-            print(f"[DEBUG] Loaded {len(loaded)} PDF docs from {pdf_file}")
+            loaded = PyPDFLoader(str(pdf_file)).load()
+            if not loaded:
+                raise ValueError("the loader returned no pages")
             documents.extend(loaded)
-        except Exception as e:
-            print(f"[ERROR] Failed to load PDF {pdf_file}: {e}")
-    
-    print(f"[DEBUG] Total documents loaded: {len(documents)}")
-    return documents 
+        except Exception as error:
+            raise RuntimeError(f"Failed to load PDF {pdf_file}: {error}") from error
+    return documents

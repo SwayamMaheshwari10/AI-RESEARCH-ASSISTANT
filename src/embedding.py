@@ -1,7 +1,6 @@
 from typing import List, Any
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from sentence_transformers import SentenceTransformer
-from src.data_loader import load_all_pdfs
 import numpy as np
 
 class EmbeddingPipeline:
